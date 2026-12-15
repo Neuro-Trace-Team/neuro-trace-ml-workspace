@@ -1,0 +1,347 @@
+# Candidate features (redundancy threshold |r|>=0.95, target not used).
+# One feature per line; '# name' = disabled. Reviewed manually and saved as default.txt.
+
+# redundancy group 1: 2 feature(s)
+baseline_paf   # baseline_spectral, missing=14.3%
+# baseline_paf_hz   # baseline_spectral, dropped: r=1.0 with baseline_paf
+
+# redundancy group 2: single
+sustained_paf_change   # sustained_change, missing=24.9%
+
+# redundancy group 3: single
+early_paf_change   # early_change, missing=18.0%
+
+# redundancy group 4: single
+sustained_paf   # sustained_spectral, missing=19.3%
+
+# redundancy group 5: single
+early_paf   # early_spectral, missing=10.4%
+
+# redundancy group 6: single
+# lep_p2_cz_latency_ms   # lep, missing=86.9%
+
+# redundancy group 7: single
+lep_peak_p2_cz_latency_ms   # lep, missing=26.1%
+
+# redundancy group 8: single
+# lep_n1_latency_ms   # lep, missing=96.8%
+
+# redundancy group 9: single
+lep_peak_n1_latency_ms   # lep, missing=35.2%
+
+# redundancy group 10: single
+# lep_n2_cz_latency_ms   # lep, missing=87.0%
+
+# redundancy group 11: single
+lep_peak_n2_cz_latency_ms   # lep, missing=35.0%
+
+# redundancy group 12: single
+tfr_high_gamma_150_350ms_cz_db   # tfr, missing=0.1%
+
+# redundancy group 13: single
+tfr_high_gamma_150_350ms_central_roi_db   # tfr, missing=0.3%
+
+# redundancy group 14: single
+tfr_high_gamma_150_350ms_c3_db   # tfr, missing=0.2%
+
+# redundancy group 15: single
+tfr_high_gamma_150_350ms_c4_db   # tfr, missing=0.2%
+
+# redundancy group 16: single
+sustained_high_gamma_power_db_change_mean_channels   # highgamma, missing=24.0%
+
+# redundancy group 17: single
+sustained_high_gamma_power_db_change_global   # highgamma, missing=24.0%
+
+# redundancy group 18: 2 feature(s)
+sustained_gamma_power_relative_change_global   # sustained_change, missing=24.0%
+# sustained_gamma_power_db_change_global   # sustained_change, dropped: r=1.0 with sustained_gamma_power_relative_change_global
+
+# redundancy group 19: 2 feature(s)
+sustained_gamma_power_relative_change_mean_channels   # sustained_change, missing=24.0%
+# sustained_gamma_power_db_change_mean_channels   # sustained_change, dropped: r=0.991 with sustained_gamma_power_relative_change_mean_channels
+
+# redundancy group 20: 2 feature(s)
+early_high_gamma_power_db_change_mean_channels   # highgamma, missing=17.0%
+# db_change_absolute_high_gamma_power   # highgamma, dropped: r=1.0 with early_high_gamma_power_db_change_mean_channels
+
+# redundancy group 21: single
+early_high_gamma_power_db_change_global   # highgamma, missing=17.0%
+
+# redundancy group 22: 2 feature(s)
+early_gamma_power_relative_change_global   # early_change, missing=17.0%
+# early_gamma_power_db_change_global   # early_change, dropped: r=1.0 with early_gamma_power_relative_change_global
+
+# redundancy group 23: 2 feature(s)
+early_gamma_power_relative_change_mean_channels   # early_change, missing=17.0%
+# early_gamma_power_db_change_mean_channels   # early_change, dropped: r=0.988 with early_gamma_power_relative_change_mean_channels
+
+# redundancy group 24: 4 feature(s)
+early_spectral_power_relative_change_global   # early_change, missing=17.0%
+# early_spectral_power_relative_change_mean_channels   # early_change, dropped: r=0.974 with early_spectral_power_relative_change_global
+# early_spectral_power_db_change_mean_channels   # early_change, dropped: r=0.977 with early_spectral_power_relative_change_global
+# early_spectral_power_db_change_global   # early_change, dropped: r=1.0 with early_spectral_power_relative_change_global
+
+# redundancy group 25: 2 feature(s)
+early_beta_power_relative_change_global   # early_change, missing=17.0%
+# early_beta_power_db_change_global   # early_change, dropped: r=1.0 with early_beta_power_relative_change_global
+
+# redundancy group 26: 2 feature(s)
+early_beta_power_relative_change_mean_channels   # early_change, missing=17.0%
+# early_beta_power_db_change_mean_channels   # early_change, dropped: r=0.991 with early_beta_power_relative_change_mean_channels
+
+# redundancy group 27: 2 feature(s)
+tfr_beta_300_1000ms_c3_db   # tfr, missing=2.7%
+# tfr_beta_300_1000ms_ipsilateral_db   # tfr, dropped: r=1.0 with tfr_beta_300_1000ms_c3_db
+
+# redundancy group 28: 2 feature(s)
+tfr_beta_300_1000ms_c4_db   # tfr, missing=2.5%
+# tfr_beta_300_1000ms_contralateral_db   # tfr, dropped: r=1.0 with tfr_beta_300_1000ms_c4_db
+
+# redundancy group 29: single
+tfr_beta_300_1000ms_central_roi_db   # tfr, missing=3.3%
+
+# redundancy group 30: single
+tfr_beta_300_1000ms_cz_db   # tfr, missing=2.7%
+
+# redundancy group 31: 2 feature(s)
+tfr_alpha_300_1000ms_c3_db   # tfr, missing=4.2%
+# tfr_alpha_300_1000ms_ipsilateral_db   # tfr, dropped: r=1.0 with tfr_alpha_300_1000ms_c3_db
+
+# redundancy group 32: 4 feature(s)
+early_alpha_power_relative_change_global   # early_change, missing=17.0%
+# early_alpha_power_relative_change_mean_channels   # early_change, dropped: r=0.981 with early_alpha_power_relative_change_global
+# early_alpha_power_db_change_mean_channels   # early_change, dropped: r=0.98 with early_alpha_power_relative_change_global
+# early_alpha_power_db_change_global   # early_change, dropped: r=1.0 with early_alpha_power_relative_change_global
+
+# redundancy group 33: 2 feature(s)
+tfr_alpha_300_1000ms_c4_db   # tfr, missing=4.0%
+# tfr_alpha_300_1000ms_contralateral_db   # tfr, dropped: r=1.0 with tfr_alpha_300_1000ms_c4_db
+
+# redundancy group 34: single
+tfr_alpha_300_1000ms_cz_db   # tfr, missing=4.3%
+
+# redundancy group 35: single
+tfr_alpha_300_1000ms_central_roi_db   # tfr, missing=5.5%
+
+# redundancy group 36: single
+early_permutation_entropy_change   # early_change, missing=17.0%
+
+# redundancy group 37: single
+# lep_n1_amplitude_uv   # lep, missing=96.8%
+
+# redundancy group 38: single
+lep_peak_n1_amplitude_uv   # lep, missing=35.2%
+
+# redundancy group 39: single
+# lep_n2_cz_amplitude_uv   # lep, missing=87.0%
+
+# redundancy group 40: single
+lep_peak_n2_cz_amplitude_uv   # lep, missing=35.0%
+
+# redundancy group 41: single
+# lep_n2_p2_cz_amplitude_uv   # lep, missing=93.6%
+
+# redundancy group 42: single
+lep_peak_n2_p2_cz_amplitude_uv   # lep, missing=46.4%
+
+# redundancy group 43: single
+# lep_p2_cz_amplitude_uv   # lep, missing=86.9%
+
+# redundancy group 44: single
+lep_peak_p2_cz_amplitude_uv   # lep, missing=26.1%
+
+# redundancy group 45: single
+tfr_delta_100_800ms_cz_db   # tfr, missing=10.7%
+
+# redundancy group 46: single
+tfr_delta_100_800ms_central_roi_db   # tfr, missing=12.9%
+
+# redundancy group 47: single
+tfr_delta_100_800ms_c4_db   # tfr, missing=9.1%
+
+# redundancy group 48: single
+tfr_delta_100_800ms_c3_db   # tfr, missing=9.5%
+
+# redundancy group 49: 4 feature(s)
+early_theta_power_relative_change_global   # early_change, missing=17.0%
+# early_theta_power_relative_change_mean_channels   # early_change, dropped: r=0.983 with early_theta_power_relative_change_global
+# early_theta_power_db_change_mean_channels   # early_change, dropped: r=0.979 with early_theta_power_relative_change_global
+# early_theta_power_db_change_global   # early_change, dropped: r=1.0 with early_theta_power_relative_change_global
+
+# redundancy group 50: single
+early_absolute_theta_power   # early_spectral, missing=10.3%
+
+# redundancy group 51: single
+tfr_theta_100_800ms_cz_db   # tfr, missing=3.9%
+
+# redundancy group 52: single
+tfr_theta_100_800ms_central_roi_db   # tfr, missing=5.0%
+
+# redundancy group 53: single
+tfr_theta_100_800ms_c4_db   # tfr, missing=3.8%
+
+# redundancy group 54: single
+tfr_theta_100_800ms_c3_db   # tfr, missing=3.9%
+
+# redundancy group 55: 4 feature(s)
+sustained_spectral_power_relative_change_global   # sustained_change, missing=24.0%
+# sustained_spectral_power_relative_change_mean_channels   # sustained_change, dropped: r=0.98 with sustained_spectral_power_relative_change_global
+# sustained_spectral_power_db_change_mean_channels   # sustained_change, dropped: r=0.98 with sustained_spectral_power_relative_change_global
+# sustained_spectral_power_db_change_global   # sustained_change, dropped: r=1.0 with sustained_spectral_power_relative_change_global
+
+# redundancy group 56: 4 feature(s)
+sustained_delta_power_relative_change_global   # sustained_change, missing=28.6%
+# sustained_delta_power_relative_change_mean_channels   # sustained_change, dropped: r=0.979 with sustained_delta_power_relative_change_global
+# sustained_delta_power_db_change_mean_channels   # sustained_change, dropped: r=0.979 with sustained_delta_power_relative_change_global
+# sustained_delta_power_db_change_global   # sustained_change, dropped: r=1.0 with sustained_delta_power_relative_change_global
+
+# redundancy group 57: single
+sustained_absolute_delta_power   # sustained_spectral, missing=24.1%
+
+# redundancy group 58: single
+sustained_relative_delta_power   # sustained_spectral, missing=24.1%
+
+# redundancy group 59: 2 feature(s)
+sustained_beta_power_relative_change_global   # sustained_change, missing=24.0%
+# sustained_beta_power_db_change_global   # sustained_change, dropped: r=1.0 with sustained_beta_power_relative_change_global
+
+# redundancy group 60: 2 feature(s)
+sustained_beta_power_relative_change_mean_channels   # sustained_change, missing=24.0%
+# sustained_beta_power_db_change_mean_channels   # sustained_change, dropped: r=0.993 with sustained_beta_power_relative_change_mean_channels
+
+# redundancy group 61: 4 feature(s)
+sustained_alpha_power_relative_change_global   # sustained_change, missing=24.0%
+# sustained_alpha_power_relative_change_mean_channels   # sustained_change, dropped: r=0.979 with sustained_alpha_power_relative_change_global
+# sustained_alpha_power_db_change_mean_channels   # sustained_change, dropped: r=0.982 with sustained_alpha_power_relative_change_global
+# sustained_alpha_power_db_change_global   # sustained_change, dropped: r=1.0 with sustained_alpha_power_relative_change_global
+
+# redundancy group 62: single
+sustained_permutation_entropy_change   # sustained_change, missing=24.0%
+
+# redundancy group 63: 4 feature(s)
+sustained_theta_power_relative_change_global   # sustained_change, missing=24.0%
+# sustained_theta_power_relative_change_mean_channels   # sustained_change, dropped: r=0.978 with sustained_theta_power_relative_change_global
+# sustained_theta_power_db_change_mean_channels   # sustained_change, dropped: r=0.98 with sustained_theta_power_relative_change_global
+# sustained_theta_power_db_change_global   # sustained_change, dropped: r=1.0 with sustained_theta_power_relative_change_global
+
+# redundancy group 64: single
+baseline_absolute_theta_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 65: single
+sustained_absolute_theta_power   # sustained_spectral, missing=19.3%
+
+# redundancy group 66: single
+baseline_relative_theta_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 67: single
+sustained_relative_theta_power   # sustained_spectral, missing=19.3%
+
+# redundancy group 68: single
+early_relative_theta_power   # early_spectral, missing=10.3%
+
+# redundancy group 69: single
+baseline_absolute_delta_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 70: single
+baseline_relative_delta_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 71: single
+baseline_relative_beta_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 72: single
+sustained_relative_beta_power   # sustained_spectral, missing=19.3%
+
+# redundancy group 73: single
+early_relative_beta_power   # early_spectral, missing=10.3%
+
+# redundancy group 74: single
+baseline_permutation_entropy   # baseline_spectral, missing=13.3%
+
+# redundancy group 75: single
+early_permutation_entropy   # early_spectral, missing=10.3%
+
+# redundancy group 76: single
+sustained_permutation_entropy   # sustained_spectral, missing=19.3%
+
+# redundancy group 77: single
+early_absolute_spectral_power   # early_spectral, missing=10.3%
+
+# redundancy group 78: single
+sustained_absolute_spectral_power   # sustained_spectral, missing=19.3%
+
+# redundancy group 79: 2 feature(s)
+absolute_high_gamma_power   # highgamma, missing=10.3%
+# early_absolute_high_gamma_power   # early_spectral, dropped: r=1.0 with absolute_high_gamma_power
+
+# redundancy group 80: single
+sustained_absolute_high_gamma_power   # sustained_spectral, missing=19.3%
+
+# redundancy group 81: single
+baseline_absolute_high_gamma_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 82: 2 feature(s)
+early_absolute_gamma_power   # early_spectral, missing=10.3%
+# early_gamma_power   # early_spectral, dropped: r=1.0 with early_absolute_gamma_power
+
+# redundancy group 83: 2 feature(s)
+sustained_absolute_gamma_power   # sustained_spectral, missing=19.3%
+# sustained_gamma_power   # sustained_spectral, dropped: r=1.0 with sustained_absolute_gamma_power
+
+# redundancy group 84: 2 feature(s)
+baseline_absolute_gamma_power   # baseline_spectral, missing=13.3%
+# baseline_gamma_power   # baseline_spectral, dropped: r=1.0 with baseline_absolute_gamma_power
+
+# redundancy group 85: single
+baseline_absolute_beta_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 86: single
+sustained_absolute_beta_power   # sustained_spectral, missing=19.3%
+
+# redundancy group 87: single
+early_absolute_beta_power   # early_spectral, missing=10.3%
+
+# redundancy group 88: single
+baseline_absolute_spectral_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 89: single
+early_absolute_alpha_power   # early_spectral, missing=10.3%
+
+# redundancy group 90: single
+early_relative_alpha_power   # early_spectral, missing=10.3%
+
+# redundancy group 91: single
+early_theta_alpha_ratio   # early_spectral, missing=10.3%
+
+# redundancy group 92: single
+sustained_absolute_alpha_power   # sustained_spectral, missing=19.3%
+
+# redundancy group 93: single
+sustained_relative_alpha_power   # sustained_spectral, missing=19.3%
+
+# redundancy group 94: single
+sustained_theta_alpha_ratio   # sustained_spectral, missing=19.3%
+
+# redundancy group 95: single
+baseline_absolute_alpha_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 96: single
+baseline_relative_alpha_power   # baseline_spectral, missing=13.3%
+
+# redundancy group 97: single
+baseline_theta_alpha_ratio   # baseline_spectral, missing=13.3%
+
+# redundancy group 98: single
+baseline_paf_prominence   # baseline_spectral, missing=13.3%
+
+# redundancy group 99: single
+sustained_paf_prominence   # sustained_spectral, missing=19.3%
+
+# redundancy group 100: single
+early_paf_prominence   # early_spectral, missing=10.3%
+
+# redundancy group 101: single
+# baseline_high_gamma_power_db_change_mean_channels   # highgamma, dropped: constant
+
+# redundancy group 102: single
+# baseline_high_gamma_power_db_change_global   # highgamma, dropped: constant
